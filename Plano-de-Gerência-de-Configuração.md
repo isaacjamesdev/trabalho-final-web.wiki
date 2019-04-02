@@ -17,25 +17,11 @@ O projeto utilizou as seguintes ferramentas - que compõe o ambiente de desenvol
 |MongoDB    |4.0.8 | Sistema de banco de dados NoSQL |
 |GitHub    | - | Sistema de controle de mudanças |
 
-## 3. Política de gestão de configuração
+### 2.2 Itens de configuração
 
-### 3.1. Níveis de controle de configuração
-O projeto irá utilizar três níveis de controle de configuração, sendo eles:
+Os itens de configuração serão todos os arquivos de código-fonte, documentação, imagens, excluindo-se os arquivos de bibliotecas, variáveis de ambiente e possíveis logs.
 
-|Nível|Descrição|
-|----------|------|
-|Monitorada|A mudança somente será feita a partir de uma política estabelecida para a configuração|
-|Comunicada|A alteração pode ser feita por qualquer membro do grupo mediante a comunicação para os outros integrantes|
-
-### 3.1.1. Definição de nível para as configurações
-|Configuração|Nível|
-|----------|------|
-|Ambiente de desenvolvimento, Escopo do Projeto E Cronograma|Monitorada|
-|Código|Comunicada|
-
-## 4. Itens de configuração
-Basicamente todos os arquivos de código-fonte, documentação, imagens, menos o que está inserido no .gitignore.
-## 5. Estrutura do Repositório
+### 2.3 Estrutura do diretório
 
 ```bash
 |-- Gerência
@@ -102,12 +88,55 @@ Basicamente todos os arquivos de código-fonte, documentação, imagens, menos o
 
 ```
 
-## 6. Controle de mudanças
-O controle de mudanças se dará à partir de issues criadas e assinaladas para os respectivos profissionais que trabalharão naquela tarefa. Será criada uma branch para a tarefa. Após a finalização, o profissional deverá realizar um merge request para a branch master, que deverá ser revisada por pelo menos dois outros desenvolvedores e aprovada/reprovada pelo responsável pelo projeto. Todos na equipe possuem permissão de leitura e escrita dos itens de configuração.
+### 2.4 Fluxo do controle de mudanças
 
-## 7. Ferramentas CASE
+O controle de mudanças se dará à partir das seguintes atividades:
+1. Criação de issues quanto ao que deve ser implementado ou corrigido no sistema.
+2. Atribuir as issues para os respectivos profissionais que trabalharão em determinada tarefa.
+3. Será criada uma branch para a tarefa.
+4. Após a finalização, o profissional deverá realizar um merge request para a branch `dev`, que deverá ser revisada por pelo menos dois outros desenvolvedores e aprovada/reprovada pelo responsável pelo projeto.
+5. Ao final de cada sprint, o produto funcional da branch `dev` é integrado à branch `master` e enviado para o cliente.  
+
+**Todos na equipe possuem permissão de leitura e escrita dos itens de configuração.**  
+
+O fluxo de trabalho pode ser melhor entendido com o exemplo abaixo:
+![fluxo de trabalho do git](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time05-SalasFGA/img/politicadebranches.png)
+
+### 2.5 Versões construídas e identificações
+
+Para este projeto, foi construída até o momento uma versão funcional, como parte da entrega do trabalho.
+
+|Versão|Data|Descrição|
+|------|------|---------|
+| 1.0 | 16/12/2018 | Entrega da versão final do projeto |
+
+As versões construídas serão identificadas seguindo o padrão X.Y, onde:
+* X: Adição de feature
+* Y: Correção de bug/adição de melhorias.
+
+### 2.6 Itens da versão de entrega
+
+As versões de entrega conterão os arquivos do projeto (_source-code_), excluindo-se os arquivos referentes às bibliotecas, arquivos de configurações da IDE utilizada, arquivos .venv, logs etc.
+
+### 2.7 Ferramentas CASE
 Controle de mudanças: GitHub.
-Controle de versão: Git
+Controle de versão: Git.
 
-## 8. Treinamento e Recursos
+## 3. Políticas de gestão de configuração
+
+### 3.1. Níveis de controle de configuração
+O projeto irá utilizar três níveis de controle de configuração, sendo eles:
+
+|Nível|Descrição|
+|----------|------|
+|Monitorada|A mudança somente será feita a partir de uma política estabelecida para a configuração|
+|Comunicada|A alteração pode ser feita por qualquer membro do grupo mediante a comunicação para os outros integrantes|
+
+### 3.1.1. Definição de nível para as configurações
+|Configuração|Nível|
+|----------|------|
+|Ambiente de desenvolvimento, Escopo do Projeto e Cronograma |Monitorada |
+|Código|Comunicada|
+
+## 4. Treinamento e Recursos
 Serão realizados treinamentos e incentivos a pesquisa, visando maior produtividade no desenvolvimento do produto.
